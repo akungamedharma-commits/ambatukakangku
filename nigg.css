@@ -1,0 +1,88 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+}
+
+.navbarito {
+    background-color: rgb(30, 30, 125);
+    width: 100%;
+    height: 10vh;
+}
+
+.ulnav {
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.linav {
+    list-style-type: none;
+    padding: 20px;
+    margin: 5px;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.linav:hover {
+    background-color: black;
+    transition: .2s ease-in-out;
+    transition-delay: .1s;
+    border-radius: 9px;
+}
+
+.anav {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.kontenchuaks {
+    background-color: #cfcfcf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.acon {
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-size: 30px;
+    width: 720px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 80px;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);;
+}
+
+.imgchuaks {
+    width: 50%;
+    height: 50%;
+}
+
+
+
+.kakier {
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    
+}
+
+.kakitext {
+    font-size: 30px;
+    color: white;
+}
